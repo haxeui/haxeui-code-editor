@@ -18,7 +18,7 @@ class MonacoCodeEditor extends InteractiveComponent {
         addClass("code-editor");
     }
 
-    private var _text:String;
+    private var _text:String = "";
     private override function get_text():String {
         if (_editor != null) {
             return _editor.getValue();
